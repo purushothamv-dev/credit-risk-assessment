@@ -1,0 +1,11 @@
+age,annual_income,employment_years,debt_to_income,credit_history_years,existing_loans,loan_amount,loan_term_months,interest_rate,savings_balance,home_ownership,education,loan_purpose,default_probability,predicted_default
+52,73577.12,19.2,0.2062,3.6,0,5329.56,36,16.0,6573.25,rent,high_school,debt_consolidation,0.240834658205666,0
+24,12405.61,7.6,0.4814,5.0,0,8331.82,48,12.9,5559.84,own,undergraduate,debt_consolidation,0.4277239589906192,0
+68,30236.97,13.8,0.2653,11.7,0,36682.6,24,10.35,5990.82,mortgage,undergraduate,home_improvement,0.2836241606509965,0
+23,59033.04,7.7,0.1945,2.3,1,34271.9,60,14.16,5972.41,rent,postgraduate,other,0.478799876577605,0
+60,55946.93,12.7,0.1592,2.5,1,7948.21,48,9.53,1122.97,rent,high_school,education,0.30008782982117693,0
+30,12000.0,4.6,0.1162,4.8,1,12130.32,60,9.28,2815.79,rent,high_school,debt_consolidation,0.29404784323489913,0
+43,37973.7,15.7,0.2179,1.1,0,27289.93,12,14.25,3053.27,rent,undergraduate,vehicle,0.44215646342303594,0
+27,142464.06,5.8,0.4106,8.5,2,20974.88,36,14.18,10305.68,mortgage,undergraduate,other,0.48452553205134175,0
+27,22299.84,6.2,0.1032,3.9,0,4458.99,24,10.47,2139.97,rent,undergraduate,other,0.24753432067043812,0
+34,58184.37,5.4,0.2487,2.9,0,13064.57,24,9.95,7006.59,own,high_school,medical,0.4462239586444402,0
